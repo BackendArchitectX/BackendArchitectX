@@ -70,7 +70,7 @@ I contribute to distributed infrastructure with an emphasis on correctness, conc
 
 - **[NUMEN](https://github.com/BackendArchitectX/NUMEN)** — Java-based data intelligence with auditability, provenance tracking and validation.
 - **[Aegis Insurance Decisioning](https://github.com/BackendArchitectX/Aegis-Insurance-Decision-Platform)** — Insurance risk simulation using Spring Boot, Angular and auditable decision workflows.
-- **[Vortex CUDA](https://github.com/BackendArchitectX/Vortex-CUDA)** — GPU-accelerated vector search using CUDA, C++20 and Java JNI with benchmark validation.
+- **[Vortex CUDA](https://github.com/BackendArchitectX/Vortex-CUDA)** — GPU-accelerated exact vector search using CUDA, C++20 and Java JNI; achieved **16.7× lower P50 latency** versus the project's scalar CPU reference on 500K × 128 vectors ([benchmarks](https://github.com/BackendArchitectX/Vortex-CUDA/blob/main/docs/BENCHMARKS.md)).
 
 ---
 
