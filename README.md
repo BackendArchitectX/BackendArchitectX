@@ -37,6 +37,8 @@ I contribute to distributed infrastructure with an emphasis on correctness, conc
 
 ### Merged Engineering Contributions
 
+- **[AutoMQ #3579](https://github.com/AutoMQ/automq/pull/3579)** — Added optional Prometheus endpoint authentication with an extensible authentication factory, reusable endpoint policy, backward compatibility and broker-level CI coverage.
+- **[Apache Druid #20955](https://github.com/apache/druid/pull/20955)** — Introduced human-readable HTTP and query timeout configuration with strict duration validation, legacy millisecond support and regression coverage.
 - **[Apache Pinot #19915](https://github.com/apache/pinot/pull/19915)** — Reduced hash collisions and unnecessary key allocations in replica-group instance lookups using a custom hash strategy.
 - **[Kestra AWS Plugin #889](https://github.com/kestra-io/plugin-aws/pull/889)** — Preserved DynamoDB binary attributes on reads with regression tests.
 - **[AutoMQ #3555](https://github.com/AutoMQ/automq/pull/3555)** — Fixed asynchronous readahead races after reader closure.
