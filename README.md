@@ -25,7 +25,7 @@
   <a href="https://github.com/BackendArchitectX?tab=repositories"><img src="./assets/link-repositories-crimson-titanium.svg" width="153" height="38" alt="All repositories" /></a>
 </p>
 
-I build and maintain reliable backend systems with a focus on **transaction correctness, concurrency, performance and fault recovery**. My experience covers production microservices, event-driven architectures, cloud infrastructure and open-source engineering.
+<p align="justify">I build reliable backend and distributed systems with a focus on <strong>correctness, concurrency, performance and operational resilience.</strong> My work spans production microservices, event-driven architectures, cloud infrastructure and open-source engineering.</p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-summary-dark.svg" /><img src="./assets/readme-text-crimson-titanium-summary-light.svg" alt="25+ total merged GitHub PRs · Apache and AutoMQ contributor" height="26" /></picture></p>
 
@@ -33,22 +33,24 @@ I build and maintain reliable backend systems with a focus on **transaction corr
 
 <h2 id="open-source-engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-open-source-engineering-dark.svg" /><img src="./assets/readme-text-crimson-titanium-open-source-engineering-light.svg" alt="Open-Source Engineering" height="37" /></picture></h2>
 
-I contribute to distributed infrastructure with an emphasis on correctness, concurrency and reliability.
+<p align="justify">I contribute to distributed infrastructure, addressing correctness, performance and reliability challenges through focused engineering improvements.</p>
 
-### Merged Engineering Contributions
+### Selected Merged Contributions
 
-- **[AutoMQ #3579](https://github.com/AutoMQ/automq/pull/3579)** — Added optional Prometheus endpoint authentication with an extensible authentication factory, reusable endpoint policy, backward compatibility and broker-level CI coverage.
-- **[Apache Druid #20955](https://github.com/apache/druid/pull/20955)** — Introduced human-readable HTTP and query timeout configuration with strict duration validation, legacy millisecond support and regression coverage.
-- **[Apache Pinot #19915](https://github.com/apache/pinot/pull/19915)** — Reduced hash collisions and unnecessary key allocations in replica-group instance lookups using a custom hash strategy.
-- **[Kestra AWS Plugin #889](https://github.com/kestra-io/plugin-aws/pull/889)** — Preserved DynamoDB binary attributes on reads with regression tests.
-- **[AutoMQ #3555](https://github.com/AutoMQ/automq/pull/3555)** — Fixed asynchronous readahead races after reader closure.
-- **[Apache Fluss #4263](https://github.com/apache/fluss/pull/4263)** — Fixed stale RPC connections with endpoint-aware caching and regression tests.
-- **[Apache Pulsar #26969](https://github.com/apache/pulsar/pull/26969)** — Improved topic watcher notification dispatch through namespace-based indexing and concurrency tests.
-- **[Apache Druid #20633](https://github.com/apache/druid/pull/20633)** — Preserved structured user-error classifications during distributed query execution.
-- **[AutoMQ #3542](https://github.com/AutoMQ/automq/pull/3542)** — Removed redundant topic cleanup notifications.
-- **[AutoMQ #3493](https://github.com/AutoMQ/automq/pull/3493)** — Prevented broker-specific metrics initialization on controller-only nodes.
+<ul>
+  <li><div align="justify"><strong><a href="https://github.com/AutoMQ/automq/pull/3579">AutoMQ #3579</a></strong> — Implemented extensible Prometheus endpoint authentication with backward compatibility and broker-level CI coverage.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/apache/druid/pull/20955">Apache Druid #20955</a></strong> — Introduced human-readable timeout configuration with strict validation, legacy compatibility and regression coverage.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/apache/pinot/pull/19915">Apache Pinot #19915</a></strong> — Optimized replica-group instance lookups by reducing hash collisions and unnecessary object allocations.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/kestra-io/plugin-aws/pull/889">Kestra AWS Plugin #889</a></strong> — Fixed DynamoDB binary attribute preservation with regression coverage.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/AutoMQ/automq/pull/3555">AutoMQ #3555</a></strong> — Resolved asynchronous readahead race conditions during reader closure.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/apache/fluss/pull/4263">Apache Fluss #4263</a></strong> — Resolved stale RPC connections through endpoint-aware connection caching.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/apache/pulsar/pull/26969">Apache Pulsar #26969</a></strong> — Optimized topic watcher notification dispatch through namespace-based indexing.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/apache/druid/pull/20633">Apache Druid #20633</a></strong> — Preserved structured error classifications across distributed query execution.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/AutoMQ/automq/pull/3542">AutoMQ #3542</a></strong> — Eliminated redundant topic cleanup notifications.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/AutoMQ/automq/pull/3493">AutoMQ #3493</a></strong> — Prevented unnecessary broker-specific metrics initialization on controller-only nodes.</div></li>
+</ul>
 
-[View merged external engineering pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABackendArchitectX+-user%3ABackendArchitectX+-repo%3Ais-a-dev%2Fregister)
+[View all merged external contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABackendArchitectX+-user%3ABackendArchitectX+-repo%3Ais-a-dev%2Fregister)
 
 ---
 
@@ -57,35 +59,41 @@ I contribute to distributed infrastructure with an emphasis on correctness, conc
 **Software Engineer | Linux Socials**  
 *Apr 2025 – Present*
 
-- Develop fraud-screening services using Spring Boot, Redis, idempotent APIs, rate limiting and fault-tolerance patterns.
-- Improve service performance, production observability and incident recovery.
+<ul>
+  <li><div align="justify">Develop resilient fraud-screening microservices using Spring Boot, Redis, idempotent APIs and fault-tolerance patterns.</div></li>
+  <li><div align="justify">Improve system performance, production observability and incident recovery.</div></li>
+</ul>
 
 **Associate Software Engineer | Merkle Inspire**  
 *Dec 2021 – Apr 2024*
 
-- Developed financial transaction workflows using Spring MVC, JPA/Hibernate, transaction isolation, optimistic locking and SQL optimization.
-- Built API integrations with concurrent processing, bounded retries, batch persistence and caching.
+<ul>
+  <li><div align="justify">Engineered financial transaction workflows with Spring MVC, JPA/Hibernate, transaction isolation and optimistic locking.</div></li>
+  <li><div align="justify">Built reliable API integrations using concurrent processing, bounded retries, batch persistence and caching.</div></li>
+</ul>
 
 ---
 
 <h2 id="selected-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-selected-projects-dark.svg" /><img src="./assets/readme-text-crimson-titanium-selected-projects-light.svg" alt="Selected Projects" height="37" /></picture></h2>
 
-- **[NUMEN](https://github.com/BackendArchitectX/NUMEN)** — Java-based data intelligence with auditability, provenance tracking and validation.
-- **[Aegis Insurance Decisioning](https://github.com/BackendArchitectX/Aegis-Insurance-Decision-Platform)** — Insurance risk simulation using Spring Boot, Angular and auditable decision workflows.
-- **[Vortex CUDA](https://github.com/BackendArchitectX/Vortex-CUDA)** — GPU-accelerated exact vector search using CUDA, C++20 and Java JNI; achieved **16.7× lower P50 latency** versus the project's scalar CPU reference on 500K × 128 vectors ([benchmarks](https://github.com/BackendArchitectX/Vortex-CUDA/blob/main/docs/BENCHMARKS.md)).
+<ul>
+  <li><div align="justify"><strong><a href="https://github.com/BackendArchitectX/NUMEN">NUMEN</a></strong> — Java-based data intelligence platform focused on data integrity, provenance, validation and auditability.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/BackendArchitectX/Aegis-Insurance-Decision-Platform">Aegis Insurance Decisioning</a></strong> — Insurance risk simulation platform built with Spring Boot and Angular, supporting auditable decision workflows.</div></li>
+  <li><div align="justify"><strong><a href="https://github.com/BackendArchitectX/Vortex-CUDA">Vortex CUDA</a></strong> — GPU-accelerated exact vector search engine built with CUDA, C++20 and Java JNI. Achieved <strong>16.7× lower P50 latency</strong> against the project's scalar CPU reference on 500K × 128 vectors (<a href="https://github.com/BackendArchitectX/Vortex-CUDA/blob/main/docs/BENCHMARKS.md">Performance benchmarks</a>).</div></li>
+</ul>
 
 ---
 
 <h2 id="technical-expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-technical-expertise-dark.svg" /><img src="./assets/readme-text-crimson-titanium-technical-expertise-light.svg" alt="Technical Expertise" height="37" /></picture></h2>
 
-| Area | Technologies |
+| Domain | Technologies |
 | --- | --- |
 | **Languages** | Java 8/17, Python, C++, JavaScript, TypeScript |
-| **Backend** | Spring Boot, Spring MVC, REST APIs, JPA/Hibernate, FastAPI, Flask |
-| **Distributed Systems** | Kafka, Redis, concurrency, idempotency, caching, resilience patterns |
-| **Cloud & DevOps** | AWS, Docker, Kubernetes, Jenkins, CI/CD |
-| **Databases** | PostgreSQL, MySQL, Oracle SQL, query optimization |
-| **Observability & Testing** | Splunk, Grafana, JUnit, Mockito, integration testing |
+| **Backend Engineering** | Spring Boot, Spring MVC, REST APIs, JPA/Hibernate, FastAPI, Flask |
+| **Distributed Systems** | Kafka, Redis, Concurrency, Idempotency, Caching, Resilience Patterns |
+| **Cloud & Infrastructure** | AWS, Docker, Kubernetes, Jenkins, CI/CD |
+| **Data Engineering** | PostgreSQL, MySQL, Oracle SQL, Query Optimization |
+| **Observability & Testing** | Splunk, Grafana, JUnit, Mockito, Integration Testing |
 
 ---
 
@@ -93,8 +101,8 @@ I contribute to distributed infrastructure with an emphasis on correctness, conc
 
 **Design for failure. Measure before optimizing. Preserve correctness.**
 
-I prioritize clear architecture, reproducible tests and systems that remain reliable under real-world operating conditions.
+<p align="justify">I prioritize simplicity in architecture, precision in implementation and reliability in production.</p>
 
-I favor focused, reviewable patches backed by regression tests and explicit failure-mode analysis.
+<p align="justify">My engineering approach emphasizes focused changes, measurable improvements, reproducible tests and well-understood failure modes.</p>
 
-**Open to backend engineering opportunities and meaningful open-source collaboration.**
+<p align="justify"><strong>Open to solving complex engineering problems and contributing to impactful open-source infrastructure.</strong></p>
