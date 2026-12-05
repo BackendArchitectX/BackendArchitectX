@@ -27,7 +27,7 @@
 
 <p align="justify">I build reliable backend and distributed systems with a focus on <strong>correctness, concurrency, performance and operational resilience.</strong> My work spans production microservices, event-driven architectures, cloud infrastructure and open-source engineering.</p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-summary-dark.svg" /><img src="./assets/readme-text-crimson-titanium-summary-light.svg" alt="25+ total merged GitHub PRs · Apache and AutoMQ contributor" height="26" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-summary-dark.svg" /><img src="./assets/readme-text-crimson-titanium-summary-light.svg" alt="30+ total merged GitHub PRs · Apache and AutoMQ contributor" height="26" /></picture></p>
 
 ---
 
