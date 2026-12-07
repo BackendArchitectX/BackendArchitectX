@@ -33,7 +33,7 @@
 
 <h2 id="open-source-engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme-text-crimson-titanium-open-source-engineering-dark.svg" /><img src="./assets/readme-text-crimson-titanium-open-source-engineering-light.svg" alt="Open-Source Engineering" height="37" /></picture></h2>
 
-<p align="justify">I contribute to distributed infrastructure, addressing correctness, performance and reliability challenges through focused engineering improvements.</p>
+<p align="justify">I contribute to open-source distributed infrastructure, with a focus on correctness, performance and operational reliability.</p>
 
 ### Selected Merged Contributions
 
