@@ -50,7 +50,7 @@
   <li><div align="justify"><strong><a href="https://github.com/AutoMQ/automq/pull/3493">AutoMQ #3493</a></strong> — Prevented unnecessary broker-specific metrics initialization on controller-only nodes.</div></li>
 </ul>
 
-[View all merged external contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABackendArchitectX+-user%3ABackendArchitectX+-repo%3Ais-a-dev%2Fregister)
+[View all merged external pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABackendArchitectX+-user%3ABackendArchitectX+-repo%3Ais-a-dev%2Fregister)
 
 ---
 
